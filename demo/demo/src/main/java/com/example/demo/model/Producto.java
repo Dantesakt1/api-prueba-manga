@@ -23,6 +23,7 @@ public class Producto {
     private Long id;
     
     private String nombre;
+    private String categoria;
     private int precio;
     private int stock; //esto permite verificar q kafka actualiza automaticamente    
 }
